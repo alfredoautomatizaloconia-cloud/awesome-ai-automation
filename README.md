@@ -20,6 +20,8 @@
 - [Data Platforms & CRM](#data-platforms--crm)
 - [Content Automation](#content-automation)
 - [Conversational AI](#conversational-ai)
+- [Scraping & Data Extraction](#scraping--data-extraction)
+- [Document Processing & OCR](#document-processing--ocr)
 - [Industry Verticals](#industry-verticals)
 - [Learning Resources](#learning-resources)
 
@@ -40,6 +42,8 @@
 - [Node-RED](https://nodered.org) - Flow-based programming for wiring hardware, APIs, and services. ([awesome-nodered](https://github.com/naimo84/awesome-nodered#readme))
 - [YepCode](https://yepcode.io) - Serverless platform to connect APIs with JavaScript/Python.
 - [Huginn](https://github.com/huginn/huginn) - Open-source IFTTT/Zapier alternative for building agents.
+- [Dify](https://dify.ai) - Open-source LLM app platform for building AI agents and RAG workflows. Self-hostable.
+- [GenFuse AI](https://genfuseai.com) - No-code AI automation platform that builds multi-step workflows via conversational AI.
 
 ## n8n Workflows & Patterns
 
@@ -78,6 +82,7 @@
 - [Together AI](https://www.together.ai) - Open-source model hosting with serverless endpoints.
 - [Fireworks AI](https://fireworks.ai) - Fast inference for open-source models.
 - [LiteLLM](https://github.com/BerriAI/litellm) - Unified API proxy for 100+ LLM providers.
+- [CrewAI](https://crewai.com) - Open-source framework for orchestrating autonomous AI agents with role-based collaboration.
 - [Cost-Safe Execution Model](https://github.com/mohamedashabo/ai-system-os) - Evidence-based model routing: GPT-4o-mini classifies, Gemini converses, DeepSeek creates, GLM reasons.
 
 ## Business Automation
@@ -88,10 +93,36 @@
 - [Lemlist](https://www.lemlist.com) - Email outreach with personalization and deliverability.
 - [Reply.io](https://reply.io) - Sales engagement platform with AI SDR.
 - [HubSpot](https://www.hubspot.com) - CRM, marketing, sales, and service automation.
-- [Cal.com](https://cal.com) - Open-source scheduling automation.
 - [DocuSign](https://www.docusign.com) - Electronic signature and agreement automation.
 - [Stripe](https://stripe.com) - Payment infrastructure with billing automation.
 - [Canny](https://canny.io) - Customer feedback management with automated routing.
+
+### Scheduling & Calendar
+
+- [Cal.com](https://cal.com) - Open-source scheduling automation.
+- [SavvyCal](https://savvycal.com) - Scheduling with calendar overlay and smart availability optimization.
+- [Reclaim.ai](https://reclaim.ai) - AI calendar assistant that auto-schedules tasks and defends focus time.
+- [Motion](https://usemotion.com) - AI-powered task and meeting scheduler that auto-organizes your calendar.
+- [Chili Piper](https://chilipiper.com) - Enterprise scheduling for sales teams with instant CRM booking.
+
+### Email Automation
+
+- [SendGrid](https://sendgrid.com) - Transactional and marketing email API by Twilio with delivery analytics.
+- [Postmark](https://postmarkapp.com) - Transactional email service focused on fast, reliable delivery.
+- [Mailgun](https://mailgun.com) - Email automation for developers with sending, routing, and validation APIs.
+
+### Customer Support
+
+- [Intercom Fin](https://intercom.com) - AI-first support platform resolving up to 50% of queries autonomously.
+- [Zendesk AI](https://zendesk.com) - Enterprise helpdesk with AI ticket routing and Answer Bot self-service.
+- [Gorgias](https://gorgias.com) - Ecommerce helpdesk auto-resolving up to 60% of tickets with AI.
+- [Freshdesk](https://freshdesk.com) - AI-powered helpdesk with Freddy AI for ticket triage and auto-resolution.
+
+### Accounting & Finance
+
+- [Stampli](https://stampli.com) - AI procure-to-pay platform unifying invoice processing, approvals, and payments.
+- [Ramp](https://ramp.com) - Corporate spend management with AI bill pay and expense automation.
+- [Bill.com](https://bill.com) - AP/AR automation with AI invoice processing and approval routing.
 
 ## Data Platforms & CRM
 
@@ -130,7 +161,32 @@
 - [OpenAI Assistants API](https://platform.openai.com/docs/assistants) - Build AI assistants with tools and knowledge.
 - [Vapi](https://vapi.ai) - Voice AI platform for building phone agents.
 - [Bland AI](https://www.bland.ai) - AI phone calling platform for business automation.
+- [Retell AI](https://retellai.com) - Production-grade voice AI agent platform with 620ms latency at $0.07/min.
+- [Synthflow AI](https://synthflow.ai) - No-code voice AI agent platform with built-in telephony and sub-500ms latency.
+- [PolyAI](https://polyai.com) - Enterprise voice AI for natural conversational phone experiences at scale.
 - [Conversation Design Institute](https://www.conversationdesigninstitute.com) - Training for conversational UX.
+
+### Forms & Data Collection
+
+- [Tally](https://tally.so) - Free unlimited form builder with native automation integrations.
+- [Fillout](https://fillout.com) - Form builder with AI generation and native database sync (Airtable, Supabase, Baserow).
+
+## Scraping & Data Extraction
+
+- [Firecrawl](https://firecrawl.dev) - Web scraping API built for AI pipelines, converts pages to LLM-ready markdown.
+- [Crawl4AI](https://github.com/unclecode/crawl4ai) - Open-source Python web crawler producing LLM-ready output.
+- [Bright Data](https://brightdata.com) - Enterprise scraping with 400M+ residential proxy network.
+- [Browse AI](https://browse.ai) - No-code AI web scraper and monitoring platform.
+- [Octoparse](https://octoparse.com) - No-code scraping with cloud extraction and pre-built templates.
+- [ParseHub](https://parsehub.com) - Visual scraper handling dynamic JavaScript-heavy sites.
+- [ScraperAPI](https://scraperapi.com) - Scraping API handling proxies, browsers, and CAPTCHAs at scale.
+- [ScrapFly](https://scrapfly.io) - Scraping API with JavaScript rendering and anti-bot bypass.
+
+## Document Processing & OCR
+
+- [Docsumo](https://docsumo.com) - AI document processing with 100+ pre-trained models for invoices and financial docs.
+- [Rossum](https://rossum.ai) - Cloud-native document processing for end-to-end invoice and AP automation.
+- [Google Document AI](https://cloud.google.com/document-ai) - Enterprise OCR and document understanding by Google Cloud.
 
 ## Industry Verticals
 
@@ -156,6 +212,20 @@
 ### Retail & E-commerce
 - [Shopify Flow](https://apps.shopify.com/flow) - E-commerce automation for Shopify stores.
 - [Klaviyo](https://www.klaviyo.com) - Email and SMS marketing automation for e-commerce.
+
+### Construction
+
+- [Procore](https://procore.com) - Construction management with AI risk prediction and automated RFI analysis.
+- [OpenSpace](https://openspace.ai) - AI jobsite documentation using 360 cameras to auto-map progress to BIM.
+- [ALICE Technologies](https://alicetechnologies.com) - AI generative construction scheduling for complex infrastructure builds.
+
+### Education
+
+- [Khanmigo](https://khanmigo.ai) - AI tutor and teaching assistant by Khan Academy with personalized tutoring.
+
+### Legal
+
+- [Harvey AI](https://harvey.ai) - Enterprise legal AI for research, contract analysis, and document drafting.
 
 ## Learning Resources
 
